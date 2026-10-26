@@ -4,23 +4,6 @@ body {
 	margin-top: 10px;
 }
 
-.navbar-item {
-	font-size: 25px;
-	border-right: 2px solid #eee;
-}
-
-.show {
-	display: block;
-}
-
-.hide {
-	display: none;
-}
-
-nav {
-	margin-bottom: 20px; 
-}
-
 .searchbar {
 	margin-bottom: 10px;
 }

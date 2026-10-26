@@ -9,41 +9,15 @@
 	<link rel="stylesheet" href="bulma.css" />
 		<script src="vue.js"></script>
 		<script src="games.js"></script>
-		<script src="handler.js"></script>
 		<link rel="stylesheet" type="text/css" href="style.css">
 		
 </head>
 <body>
 	<div id="root">
 		<h1 class="title is-1 headline">lets-gamedev.de</h1>
-		<nav class="navbar" role="navigation" aria-label="main navigation">
-			<div class="navbar-brand">
-				<a role="button" id="burger" class="navbar-burger burger" onclick="onBurger()" aria-label="menu" aria-expanded="false" data-target="mainNavBar">
-				  <span aria-hidden="true"></span>
-				  <span aria-hidden="true"></span>
-				  <span aria-hidden="true"></span>
-				</a>
-			</div>
-			<div id="mainNavBar" class="navbar-menu">
-				<div class="navbar-start">
-					<a class="navbar-item" onclick="swapTab('home')">Home</a>
-					<a class="navbar-item" onclick="swapTab('games')">Games</a>
-					<a class="navbar-item" onclick="swapTab('engines')">Engines</a>
-					<a class="navbar-item" onclick="swapTab('learn')">Lernen</a>
-					<a class="navbar-item" href="https://discord.gg/PsEVhMC" target="_blank"><i style="margin-right:5px;" class="fab fa-discord"></i>Discord</a>
-				</div>
-			</div>
-		</nav>
-
-		<div id="home">
-			<div class="title is-1 lgd-color">{{l.de.secHome.wellcome}}</div>
-			<p class="is-size-4">{{l.de.secHome.text1}}</p>
-		</div>
-
-		<!-- Games -->
-		<div id="games">
-			<div class="title is-1 lgd-color">{{l.de.secGames.wellcome}}</div>
-			<p class="is-size-4">{{l.de.secGames.text1}}</p>
+		<div>
+			<div class="title is-1 lgd-color">Mit welcher Engine entwickelt?</div>
+			<p class="is-size-4">Vielen Spielen sieht man nicht an, wie sie entwickelt wurden. Und eigentlich ist das auch gar nicht wichtig für dich als Spieler. Aber vielleicht bist du neugierig und willst wissen, welches Spiel mit welcher Engine entwickelt wurde. Darum habe ich hier eine Liste von Spielen zusammengestellt, die du durchstöbern kannst.</p>
 			<hr>
 			<div class="columns">
 				<div class="column">
@@ -56,23 +30,10 @@
 			<game-table :data="games" :head="head" :filter-key="searchQuery"></game-table>
 		</div>
 
-		<!-- Engines -->
-		<div id="engines">
-			<div class="title is-4">{{l.de.engines}}</div>
-			<div class="title is-1 lgd-color">{{l.de.secEngines.wellcome}}</div>
-			<p class="is-size-4">{{l.de.secEngines.text1}}</p>
-		</div>
-
-		<div id="learn">
-			<div class="title is-4">{{l.de.learn}}</div>
-			<div class="title is-1 lgd-color">{{l.de.secLearn.wellcome}}</div>
-			<p class="is-size-4">{{l.de.secLearn.text1}}</p>
-		</div>
-
 		<image-modal></image-modal>
 	</div>
 	<hr>
-	<div>Fehler gefunden? <a href="https://github.com/letsgamedev/gamesengine/issues" target="_blank">Hier klicken!</a></div>
+	<div>Fehler gefunden? <a href="https://github.com/letsgamedev/gamesengine/issues" target="_blank">Hier klicken!</a> · <a href="https://discord.gg/PsEVhMC" target="_blank"><i class="fab fa-discord"></i> Discord</a></div>
 	
 	<footer>© tom bleek <span class="icon"><a href="http://tombleek.de/" target="_blank"><i class="fa fa-home"></i></a></span></footer>
 

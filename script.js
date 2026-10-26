@@ -166,35 +166,6 @@ Vue.component('image-modal', {
 var app = new Vue({
     el: '#root',
     data: {
-        l: {
-            de: {
-                gamesInstruction: 'Welches Spiel wurde mit welcher Engine entwickelt?',
-                engines: 'Eine Übersicht kleiner und großer Game Engines',
-                learn: 'Tutorials, Bücher und Videokurse',
-                home: 'Home',
-                secGames: {
-                  wellcome: "Mit welcher Engine entwickelt?",
-                  text1: "Vielen Spielen sieht man nicht an, wie sie entwickelt wurden. Und eigentlich ist das auch gar nicht wichtig für dich als Spieler. Aber vielleicht bist du neugierig und willst wissen, welches Spiel mit welcher Engine entwickelt wurde. Darum habe ich hier eine Liste von Spielen zusammengestellt, die du durchstöbern kannst."
-                },
-                secHome: {
-                    wellcome: "Auf geht's! Spiele programmieren!",
-                    text1: "Du hast Lust selbst ein Spiel zu programmieren? Dann bist du hier genau richtig. Auf lets-gamedev.de wirst du alle wichtigen Infomrationen finden, die dir helfen werden mit der Spieleentwicklung zu beginnen."
-                },
-                secEngines: {
-                    wellcome: "Game Engines",
-                    text1: "Wer die Wahl hat, hat die Qual. Welche Engine ist für dein Spielprojekt oder für dich als Entwickler geeignet? Eine ultimative Antwort kann es darauf nicht geben. Darum stelle ich dir hier die momentan wichtigsten Engine und Bibliotheken vor die wirklich relevant sind."
-                },
-                secLearn: {
-                    wellcome: "Learning by doing!",
-                    text1: "Du hast dir deine Wunschengine rausgesucht und suchst nun nach den richtigen Quellen um zu lernen wie du damit umgehst? Oder du suchst allgemeine tolle Infos über das Programmieren. Das alles wirst du hier finden."
-                }
-            },
-
-            en: {
-                gamesIinstruction: 'The the the english the they cool.'
-            }
-        },
-
         searchQuery: '',
 
         head: ['Name', 'Screen Shot', 'Engine', 'Release', '<span class="icon"><i class="fa fa-youtube-play"></i></span>'],
